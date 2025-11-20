@@ -1,0 +1,8 @@
+reportlab==4.0.7
+Pillow==10.2.0
+matplotlib==3.8.2
+pymysql==1.1.0
+pyzbar==0.1.9
+opencv-python==4.9.0.80
+numpy==1.26.3
+
